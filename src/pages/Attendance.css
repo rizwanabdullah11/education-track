@@ -1,0 +1,69 @@
+.attendance-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.camera-card {
+  text-align: center;
+  padding: 40px;
+}
+
+.camera-card video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 24px;
+  border: 4px solid var(--border-color);
+}
+
+.camera-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.camera-controls .btn {
+  min-width: 140px;
+}
+
+.attendance-result {
+  margin-top: 30px;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+  border: 2px solid var(--success-color);
+  border-radius: 16px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.attendance-result h3 {
+  color: var(--success-color);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attendance-result p {
+  margin: 12px 0;
+  font-size: 15px;
+}
+
+.attendance-result p strong {
+  color: var(--success-color);
+  margin-right: 8px;
+}
+
+.attendance-icon {
+  width: 60px;
+  height: 60px;
+  background: var(--success-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: white;
+  font-size: 28px;
+}
